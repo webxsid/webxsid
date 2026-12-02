@@ -32,14 +32,23 @@ const { items, label } = Astro.props as Props;
           aria-hidden={index === 0 ? undefined : "true"}
         >
           {shot.type === "image" ? (
-            <Image
-              src={shot.src}
-              alt={shot.alt}
-              widths={[640, 960, 1280, 1600]}
-              sizes="(min-width: 56rem) 48rem, 100vw"
-              loading={index === 0 ? "eager" : "lazy"}
-              decoding="async"
-            />
+            typeof shot.src === "string" ? (
+              <img
+                src={shot.src}
+                alt={shot.alt}
+                loading={index === 0 ? "eager" : "lazy"}
+                decoding="async"
+              />
+            ) : (
+              <Image
+                src={shot.src}
+                alt={shot.alt}
+                widths={[640, 960, 1280, 1600]}
+                sizes="(min-width: 56rem) 48rem, 100vw"
+                loading={index === 0 ? "eager" : "lazy"}
+                decoding="async"
+              />
+            )
           ) : (
             <ProjectArtifact artifact={shot.artifact} />
           )}
@@ -59,7 +68,11 @@ const { items, label } = Astro.props as Props;
         >
           <span class="shot-deck-tab-thumb" aria-hidden="true">
             {shot.type === "image" ? (
-              <Image src={shot.src} alt="" widths={[160]} sizes="5rem" loading="lazy" />
+              typeof shot.src === "string" ? (
+                <img src={shot.src} alt="" loading="lazy" decoding="async" />
+              ) : (
+                <Image src={shot.src} alt="" widths={[160]} sizes="5rem" loading="lazy" />
+              )
             ) : (
               <ProjectArtifact artifact={shot.artifact} label="" />
             )}

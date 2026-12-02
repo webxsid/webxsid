@@ -20,14 +20,18 @@ const { items } = Astro.props as Props;
           style={`--i: ${index}`}
         >
           {item.type === "image" ? (
-            <Image
-              src={item.src}
-              alt={item.alt}
-              widths={[320, 480, 640, 1280]}
-              sizes="14rem"
-              loading="lazy"
-              decoding="async"
-            />
+            typeof item.src === "string" ? (
+              <img src={item.src} alt={item.alt} loading="lazy" decoding="async" />
+            ) : (
+              <Image
+                src={item.src}
+                alt={item.alt}
+                widths={[320, 480, 640, 1280]}
+                sizes="14rem"
+                loading="lazy"
+                decoding="async"
+              />
+            )
           ) : (
             <ProjectArtifact artifact={item.artifact} />
           )}

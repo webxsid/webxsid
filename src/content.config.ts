@@ -23,7 +23,7 @@ const projects = defineCollection({
     pattern: "**/*.md",
     base: "./src/content/projects",
   }),
-  schema: ({ image }) => z.object({
+  schema: () => z.object({
     title: z.string(),
     summary: z.string(),
     // Real screenshots of the work. The first leads on the project page; lists
@@ -31,7 +31,9 @@ const projects = defineCollection({
     shots: z
       .array(
         z.object({
-          src: image(),
+          // Use public URLs so screenshots can be managed without Astro's
+          // content-image import transform.
+          src: z.string(),
           alt: z.string(),
           // Short name for the view, used to pick it on the project page.
           caption: z.string().optional(),
