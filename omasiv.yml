@@ -71,7 +71,7 @@ collections:
         type: list
         label: Screenshots
         fields:
-          - {name: src, type: image, label: Source, required: true, media: CDN}
+          - {name: src, type: image, label: Source, required: true, media: images}
           - {name: alt, type: string, required: true}
           - {name: caption, type: string}
   - name: notes
