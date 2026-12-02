@@ -26,6 +26,16 @@ seo:
   title: Omasiv — Local-first Markdown CMS & Personal Publishing Hub
 atproto:
   uri: at://did:plc:vw2gdoqzbvjkqfy6ulpn4cb3/site.standard.document/3n3obma7vldsv
+shots:
+  - alt: App home screen listing five sites in the sidebar and main list (demo-hugo, demo-zola, demo-jekyll, demo-astro, demo-eleventy), each with its address, draft count, conflict count, health and last activity, with an activity feed on the right.
+    caption: Every site you add shows up on Home, with its drafts, conflicts and health at a glance
+    src: /images/05-home-sites.png
+  - alt: The Posts list for a Hugo site named demo-hugo, showing two entries, "Second post" and "First post", with their file names and dates, under a toolbar of filters and sort options.
+    caption: A site's posts, sorted by date, with the file name shown under each title.
+    src: /images/06-hugo-posts.png
+  - alt: The Markdown editor open on an entry called "First post", showing formatted text with a link and a bulleted list, a formatting toolbar, a word count and buttons for Focus, Fields and Preview.
+    caption: Write an entry in Markdown, with a formatting toolbar, and switch between Focus, Fields and Preview.
+    src: /images/07-entry-editor.png
 ---
 Omasiv takes its name from the Finnish *oma sivu*, meaning "one's own page". It's an **open-source, local-first publishing application** built around the idea that your personal website should be the centre of your presence on the web.
 
