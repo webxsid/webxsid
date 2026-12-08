@@ -15,6 +15,11 @@ collections:
   - name: writing
     path: src/content/writing
     url: /writing/{slug}/
+    listFields:
+      - title
+      - summary
+      - publishedAt
+      - tags
     fields:
       - {name: title, type: string, required: true}
       - {name: summary, type: text, required: true}
