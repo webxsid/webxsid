@@ -7,11 +7,11 @@ featured: true
 order: 1
 seo:
   description: Softwares have shifted from ownership to permissions. Here's why it matters and why we should all care about the shift
+atproto:
+  uri: at://did:plc:vw2gdoqzbvjkqfy6ulpn4cb3/site.standard.document/3n4a6abnkmh52
 ---
-
-Not too long ago, buying something meant owning it perpetually. Your files lived on your machine, your photos on your hard drive,
-your music collection wasn't tied to a subscription. If the company disappeared tomorrow you still had the data. While today almost 
-everything sits behind an account, a subscription, your data is stored on the ["cloud"](https://imgs.xkcd.com/comics/the_cloud.png). 
+Not too long ago, buying something meant owning it perpetually. Your files lived on your machine, your photos on your hard drive, your music collection wasn't tied to a subscription. If the company disappeared tomorrow you still had the data. 
+While today almost everything sits behind an account, a subscription, your data is stored on the ["cloud"](https://imgs.xkcd.com/comics/the_cloud.png). 
 
 Recent events have made that increasingly difficult to ignore. 
 Sony recently announced that all new PlayStation games will become [digital-only from 2028](https://in.ign.com/grand-theft-auto-vi/265239/sony-just-killed-discs-physical-disc-production-to-end-january-2028-for-new-games-releasing-on-plays), marking another step away from physical ownership. 
