@@ -18,6 +18,7 @@ collections:
     view:
       fields:
         - summary
+        - publishedAt
         - tags
     fields:
       - {name: title, type: string, required: true}
