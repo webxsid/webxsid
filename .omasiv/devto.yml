@@ -1,4 +1,5 @@
 # dev.to cross-post settings for this site (written by the app; see ADR 0059)
+account: webxsid
 url: https://webxsid.com
 key: devto
 collections:
