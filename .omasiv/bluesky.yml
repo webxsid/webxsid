@@ -3,7 +3,7 @@ did: did:plc:vw2gdoqzbvjkqfy6ulpn4cb3
 url: https://webxsid.com
 key: bluesky
 collections:
-    notes: {post: auto, url: '/notes/{slug}/', template: '{body}', linkCard: true}
+    notes: {post: auto, url: '/notes/{slug}/', template: '{body}', linkCard: false}
     now: {post: "off", url: '/now/{slug}/', template: '{title} {url}', linkCard: true}
     projects: {post: explicit, url: '/projects/{slug}/', template: "{title} \n{summary}\n\n{url}", linkCard: true}
     references: {post: "off", url: '/references/{slug}/', template: '{title} {url}', linkCard: true}
