@@ -26,7 +26,7 @@ collections:
       - {name: publishedAt, type: date, label: Publication date, required: true}
       - {name: tags, type: list}
       - {name: kind, type: select, options: [blog, note]}
-      - {name: draft, type: boolean, required: true}
+      - {name: draft, type: boolean}
       - {name: featured, type: boolean}
       - {name: order, type: number}
       - name: seo
